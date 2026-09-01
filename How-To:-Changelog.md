@@ -43,7 +43,7 @@ Try to always use the following categories:
 - `... Features:` for additions to the functionality of the framework. This can be both software and methodological.
 - `... Changes:` for changes to the functionality of the framework. This can be both software and methodological.
 - `Bugfixes:` for bug fixes.
-- `... Optimizations`: for improvements in any computing aspect of the framework, from memory usage, to execution speed, and more.
+- `... Optimizations:` for improvements in any computing aspect of the framework, from memory usage, to execution speed, and more.
 - `Debug:` for additions and changes relevant only or debugging.
 - `Info:` for custom notes that are relevant for this version.
 
@@ -126,4 +126,23 @@ Date: 2013-01-02
     - Something A. (#1)
   Changes:
     - Something C. (#2)
+```
+
+
+# Helpers
+
+All categories (including with expansions), in order:
+```
+  Major Features:
+  Features:
+  Minor Features:
+  Major Changes:
+  Changes:
+  Minor Changes:
+  Bugfixes:
+  Major Optimizations:
+  Optimizations:
+  Minor Optimizations:
+  Debug:
+  Info:
 ```
