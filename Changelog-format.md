@@ -1,5 +1,7 @@
 # How to format the CHANGELOG
 
+A single file stores the entire CHANGELOG of the framework, the `CHANGELOG` file in the root directory.
+
 The changelog consists of one or multiple version sections. Each version section has to start with the [version section start](#version-section-start) line. Each version section describes exactly one version with an arbitrary amount of categories that each may have an arbitrary amount of entries.
 
 Do not use tabs, and do not leave whitespace at the end of lines ("trailing spaces").
