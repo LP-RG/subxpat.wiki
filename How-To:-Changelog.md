@@ -44,6 +44,7 @@ Try to always use the following categories:
 - `... Changes:` for changes to the functionality of the framework. This can be both software and methodological.
 - `Bugfixes:` for bug fixes.
 - `... Optimizations:` for improvements in any computing aspect of the framework, from memory usage, to execution speed, and more.
+- `Documentation:` for documentation stuff.
 - `Debug:` for additions and changes relevant only or debugging.
 - `Info:` for custom notes that are relevant for this version.
 
@@ -143,6 +144,7 @@ All categories (including with expansions), in order:
   Major Optimizations:
   Optimizations:
   Minor Optimizations:
+  Documentation:
   Debug:
   Info:
 ```
